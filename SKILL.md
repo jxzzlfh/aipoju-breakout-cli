@@ -1,5 +1,5 @@
 ---
-name: 破局CLI助手
+name: aipoju-breakout-cli
 description: 破局CLI助手——用破局CLI（breakout 命令）一站式查询和操作 AI破局俱乐部官网（aipoju.com）。能查账号与会员有效期，搜主题（精华、热门、分类、按作者，含洋哥/findyi/易洋），点赞、收藏、评论、投币，查破局行动和行动营（训练营）、行动手册和预习手册、线下组局、Skill 商城与发布、AI 之心、勋章，和 AI 洋哥（Yangclaw）对话；还负责破局CLI的安装、登录授权、服务器无浏览器部署、换机迁移和授权自动续期。用户提到破局CLI、破局官网、AI破局俱乐部、洋哥、行动营、组局、AI 之心、breakout 时使用。
 ---
 
